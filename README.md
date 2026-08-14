@@ -1,6 +1,6 @@
 # Luiza Karapetyan
 
-**I build AI systems that have to work outside the demo.**
+**I build AI systems end to end, from the first dataset to production deployment.**
 
 I like owning the whole path: `data → model → runtime → integration → adoption`.
 
